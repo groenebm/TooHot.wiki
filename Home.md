@@ -25,11 +25,6 @@ The temperature sensor and the LEDs are united by the arduino, by reading in the
 When the water is cold, below 70 degrees, the LEDs are blue. When the water is a comfortable temperature, between 80 and 115 degrees, the led's are gree. Once the temperature gets above 115 degrees, the leds turn red. This is an added value that is immediatly apparent and visible to anyone in the bathroom at the time of the shower. 
 
 
-Value Added- Being able to chop up and solder the LED light strip was definitly an excercise in value added, and being able to combine a passive led strip and a passive temperature chip into an active sensor- display system is satisfying. 
-
-
-
-
 Code for the OneWire from here: my value added was cleaning it up to be useful for the purposes of temperature detection, it gave WAY too much information all at once. There is some number conversions from Hex to temperature and then to fareheit. 
 
 
@@ -38,6 +33,9 @@ https://www.pjrc.com/teensy/td_libs_OneWire.html
 Temperature range color matching research is based from this article
 
 https://www.wsj.com/articles/burning-question-what-is-the-best-water-temperature-for-your-bath-or-shower-1451931152
+
+LED setup is based on this tutorial by Adafruit
+https://learn.adafruit.com/rgb-led-strips/arduino-code
 
 
 
